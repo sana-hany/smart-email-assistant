@@ -20,7 +20,10 @@ Backend APIs handle authentication, email parsing, AI prompt orchestration, and 
 Clean separation of backend, frontend, and extension layers for easy development and maintenance.
 
 ### 🧩 Tech Stack
-**Backend**: Spring Boot, Spring AI, Java
+**Backend**: Spring Boot, Spring AI, Java 
+
 **Frontend**: React, Vite, JavaScript/TypeScript
+
 **Browser Extension**: Chrome APIs, content scripts, messaging
+
 **Build Tools**: Maven, Node.js
