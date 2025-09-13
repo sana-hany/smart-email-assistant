@@ -1,0 +1,18 @@
+# Node (frontend + chrome extension)
+node_modules/
+dist/
+build/
+
+# Java (Spring Boot)
+target/
+*.class
+
+# Environment files
+.env
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
